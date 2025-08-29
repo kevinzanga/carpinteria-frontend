@@ -15,8 +15,7 @@ Frontend de la aplicación de gestión de Carpintería construida con **React**,
 
 1. Clonar el repositorio:
     ```bash
-    git clone <repo_url>
-    cd <repo_frontend_folder>
+    git clone https://github.com/kevinzanga/carpinteria-frontend.git
     ```
 
 2. Instalar dependencias:
